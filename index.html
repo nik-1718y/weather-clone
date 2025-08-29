@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather Clone</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+  <nav class="navbar">
+    <div class="logo">Weather Web</div>
+    <div class="search">
+      <input type="text" placeholder="Search city...">
+      <button>🔍</button>
+    </div>
+    <div class="menu">
+      <a href="#">Today</a>
+      <a href="#">Hourly</a>
+      <a href="#">Daily</a>
+      <a href="#">Radar</a>
+    </div>
+  </nav>
+
+  
+  <section class="hero">
+    <div class="overlay">
+      <h1>Delhi</h1>
+      <h2>32°C</h2>
+      <p>Partly Cloudy</p>
+    </div>
+  </section>
+  <section class="forecast">
+    <h2>Today’s Forecast</h2>
+    <div class="forecast-grid">
+      <div class="forecast-box">
+        <p>10 AM</p>
+        <img src="https://openweathermap.org/img/wn/02d.png" alt="icon">
+        <h3>30°C</h3>
+      </div>
+      <div class="forecast-box">
+        <p>1 PM</p>
+        <img src="https://openweathermap.org/img/wn/01d.png" alt="icon">
+        <h3>32°C</h3>
+      </div>
+      <div class="forecast-box">
+        <p>4 PM</p>
+        <img src="https://openweathermap.org/img/wn/03d.png" alt="icon">
+        <h3>31°C</h3>
+      </div>
+      <div class="forecast-box">
+        <p>7 PM</p>
+        <img src="https://openweathermap.org/img/wn/04n.png" alt="icon">
+        <h3>28°C</h3>
+      </div>
+    </div>
+  </section>
+
+  
+  <section class="chart-map-container">
+    
+    <div class="chart-section">
+      <h2>Temperature Trend</h2>
+      <div class="chart-placeholder">
+        <img src="https://ewscripps.brightspotcdn.com/dims4/default/a8c169e/2147483647/strip/true/crop/1920x1080+0+0/resize/1280x720!/quality/90/?url=http%3A%2F%2Fewscripps-brightspot.s3.amazonaws.com%2F80%2F5a%2F826c5f1d4d2397f9d63c477c044f%2F7-day-pm.png" alt="Temperature Graph">
+      </div>
+    </div>
+
+    
+    <div class="map-section">
+      <h2>Location Map</h2>
+      <div class="map-placeholder">
+        <img src="https://cms.accuweather.com/wp-content/uploads/2022/05/Screen-Shot-2022-05-17-at-6.09.10-AM.png" alt="City Map">
+      </div>
+    </div>
+  </section>
+
+
+  <section class="extra">
+    <div class="extra-box">
+      <h3>Humidity</h3>
+      <p>65%</p>
+    </div>
+    <div class="extra-box">
+      <h3>Wind</h3>
+      <p>12 km/h</p>
+    </div>
+    <div class="extra-box">
+      <h3>Sunrise</h3>
+      <p>6:15 AM</p>
+    </div>
+    <div class="extra-box">
+      <h3>Sunset</h3>
+      <p>6:45 PM</p>
+    </div>
+  </section>
+
+</body>
+</html>
